@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "harder_progression:rose_nugget"
+    }
+  },
+  "result": {
+    "item": "harder_progression:raw_rose",
+    "count": 1
+  }
+}

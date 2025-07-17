@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "harder_progression:raw_rose"
+  },
+  "result": "harder_progression:rose_ingot",
+  "experience": 0.7,
+  "cookingtime": 250
+}

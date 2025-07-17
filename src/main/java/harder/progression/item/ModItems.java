@@ -1,0 +1,48 @@
+package harder.progression.item;
+
+import harder.progression.Harder_progression;
+import harder.progression.ModBlocks;
+import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.minecraft.item.*;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.util.Identifier;
+
+public class ModItems {
+    // Rose Ores
+    public static final Item ROSE_NUGGET = registerItem("rose_nugget", new Item(new FabricItemSettings()));
+    public static final Item ROSE_GOLD_INGOT = registerItem("rose_gold_ingot", new Item(new FabricItemSettings()));
+    public static final Item ROSE_INGOT = registerItem("rose_ingot", new Item(new FabricItemSettings()));
+    public static final Item RAW_ROSE = registerItem("raw_rose", new Item(new FabricItemSettings()));
+
+    // Rose Gold Tools
+    public static final Item ROSE_GOLD_PICKAXE = registerItem("rose_gold_pickaxe",
+            new PickaxeItem(ModToolMaterials.ROSE_GOLD, 1, -2.8F, new FabricItemSettings()));
+
+    private static Item registerItem(String name, Item item) {
+        return Registry.register(Registries.ITEM, new Identifier(Harder_progression.MOD_ID, name), item);
+    }
+
+    public static void registerModItems() {
+        Harder_progression.LOGGER.info("Registering Mod Items for " + Harder_progression.MOD_ID);
+
+        // Add items to creative inventory
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
+            entries.add(ROSE_GOLD_INGOT);
+            entries.add(ROSE_INGOT);
+            entries.add(ROSE_NUGGET);
+            entries.add(RAW_ROSE);
+        });
+
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
+            entries.add(ROSE_GOLD_PICKAXE);
+        });
+
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
+            entries.add(ModBlocks.ROSE_ORE);
+        });
+
+    }
+
+}

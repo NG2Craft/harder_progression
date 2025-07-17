@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "harder_progression",
+	"version": "${version}",
+	"name": "harder_progression",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/harder_progression/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"harder.progression.Harder_progression"
+		],
+		"client": [
+			"harder.progression.Harder_progressionClient"
+		]
+	},
+	"mixins": [
+		"harder_progression.mixins.json",
+		{
+			"config": "harder_progression.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
