@@ -17,6 +17,12 @@ public class ModBlocks {
                     .requiresTool()
                     .sounds(BlockSoundGroup.STONE)));
 
+    public static final Block ROSE_GOLD_BLOCK = registerBlock("rose_gold_block",
+            new Block(FabricBlockSettings.create()
+                    .strength(3.0f, 3.0f)
+                    .requiresTool()
+                    .sounds(BlockSoundGroup.STONE)));
+
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
         return Registry.register(Registries.BLOCK, new Identifier(Harder_progression.MOD_ID, name), block);

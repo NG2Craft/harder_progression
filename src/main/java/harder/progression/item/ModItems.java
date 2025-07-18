@@ -43,6 +43,10 @@ public class ModItems {
             entries.add(ModBlocks.ROSE_ORE);
         });
 
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
+            entries.add(ModBlocks.ROSE_GOLD_BLOCK);
+        });
+
     }
 
 }

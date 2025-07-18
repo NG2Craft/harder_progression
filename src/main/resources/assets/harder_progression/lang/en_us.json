@@ -4,5 +4,6 @@
   "item.harder_progression.rose_ingot": "Rose Ingot",
   "item.harder_progression.rose_gold_ingot": "Rose Gold Ingot", 
   "item.harder_progression.rose_gold_pickaxe": "Rose Gold Pickaxe",
-  "block.harder_progression.rose_ore": "Rose Ore"
+  "block.harder_progression.rose_ore": "Rose Ore",
+  "block.harder_progression.rose_gold_block": "Rose Gold Block"
 }

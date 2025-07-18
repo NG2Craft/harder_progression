@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "harder_progression:rose_ore"
+    "harder_progression:rose_ore",
+    "harder_progression:rose_gold_block"
   ]
 }
