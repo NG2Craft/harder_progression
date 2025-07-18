@@ -1,5 +1,6 @@
-package harder.progression;
+package harder.progression.block.rose;
 
+import harder.progression.Harder_progression;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.block.Block;
@@ -10,7 +11,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.minecraft.sound.BlockSoundGroup;
 
-public class ModBlocks {
+public class RoseBlocks {
     public static final Block ROSE_ORE = registerBlock("rose_ore",
             new Block(FabricBlockSettings.create()
                     .strength(4.5f, 3.0f)

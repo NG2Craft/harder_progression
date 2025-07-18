@@ -1,6 +1,7 @@
 package harder.progression;
 
-import harder.progression.item.ModItems;
+import harder.progression.block.rose.RoseBlocks;
+import harder.progression.item.rose.RoseItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -20,8 +21,8 @@ public class Harder_progression implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		ModItems.registerModItems();
-		ModBlocks.registerModBlocks();
+		RoseItems.registerModItems();
+		RoseBlocks.registerModBlocks();
 
 		LOGGER.info("Hello Fabric world!");
 	}

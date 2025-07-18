@@ -1,14 +1,14 @@
-package harder.progression.item;
+package harder.progression.item.rose;
 
 import net.minecraft.item.ToolMaterial;
 import net.minecraft.recipe.Ingredient;
 
 import java.util.function.Supplier;
 
-public enum ModToolMaterials implements ToolMaterial {
+public enum RoseTools implements ToolMaterial {
     ROSE_GOLD(2, 1561, 12.0F, 2.0F, 14, () -> {
         // mining level, durability, speed, attack damage, enchantability
-        return Ingredient.ofItems(ModItems.ROSE_GOLD_INGOT);
+        return Ingredient.ofItems(RoseItems.ROSE_GOLD_INGOT);
     });
 
     private final int miningLevel;
@@ -18,7 +18,7 @@ public enum ModToolMaterials implements ToolMaterial {
     private final int enchantability;
     private final Supplier<Ingredient> repairIngredient;
 
-    ModToolMaterials(int miningLevel, int itemDurability, float miningSpeed, float attackDamage,
+    RoseTools(int miningLevel, int itemDurability, float miningSpeed, float attackDamage,
             int enchantability, Supplier<Ingredient> repairIngredient) {
         this.miningLevel = miningLevel;
         this.itemDurability = itemDurability;

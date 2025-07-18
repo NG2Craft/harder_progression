@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "harder_progression:item/rose_nugget"
+    "layer0": "harder_progression:item/rose/rose_nugget"
   }
 }
