@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "harder_progression:raw_rose_block"
+          "name": "harder_progression:rose_gold_block"
         }
       ],
       "conditions": [

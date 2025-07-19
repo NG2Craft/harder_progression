@@ -15,6 +15,7 @@ public class RoseItems {
     public static final Item ROSE_GOLD_INGOT = registerItem("rose_gold_ingot", new Item(new FabricItemSettings()));
     public static final Item ROSE_INGOT = registerItem("rose_ingot", new Item(new FabricItemSettings()));
     public static final Item RAW_ROSE = registerItem("raw_rose", new Item(new FabricItemSettings()));
+    public static final Item HARDENED_ROSE = registerItem("hardened_rose", new Item(new FabricItemSettings()));
 
     // Rose Gold Tools
     public static final Item ROSE_GOLD_PICKAXE = registerItem("rose_gold_pickaxe",
@@ -33,6 +34,7 @@ public class RoseItems {
             entries.add(ROSE_INGOT);
             entries.add(ROSE_NUGGET);
             entries.add(RAW_ROSE);
+            entries.add(HARDENED_ROSE);
         });
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
@@ -44,6 +46,7 @@ public class RoseItems {
             entries.add(RoseBlocks.ROSE_GOLD_BLOCK);
             entries.add(RoseBlocks.RAW_ROSE_BLOCK);
             entries.add(RoseBlocks.ROSE_BLOCK);
+            entries.add(RoseBlocks.HARDENED_ROSE_BLOCK);
         });
 
     }

@@ -4,6 +4,7 @@ import harder.progression.block.rose.RoseBlocks;
 import harder.progression.item.copper.CopperItems;
 import harder.progression.item.diamond.DiamondItems;
 import harder.progression.item.rose.RoseItems;
+import harder.progression.item.steel.Steelitems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -27,6 +28,7 @@ public class Harder_progression implements ModInitializer {
 		RoseItems.registerModItems();
 		CopperItems.registerModItems();
 		DiamondItems.registerModItems();
+		Steelitems.registerModItems();
 
 		// Register Blocks
 		RoseBlocks.registerModBlocks();

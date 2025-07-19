@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "harder_progression:hardened_rose"
+    }
+  },
+  "result": {
+    "item": "harder_progression:hardened_rose_block",
+    "count": 1
+  }
+}
