@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "harder_progression:rose_block"
+    }
+  ],
+  "result": {
+    "item": "harder_progression:rose_ingot",
+    "count": 9
+  }
+}

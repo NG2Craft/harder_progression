@@ -4,8 +4,10 @@
   "item.harder_progression.rose_ingot": "Rose Ingot",
   "item.harder_progression.rose_gold_ingot": "Rose Gold Ingot", 
   "item.harder_progression.rose_gold_pickaxe": "Rose Gold Pickaxe",
+  "item.harder_progression.copper_nugget": "Copper Nugget",
+  "item.harder_progression.diamond_nugget": "Diamond Nugget",
   "block.harder_progression.rose_ore": "Rose Ore",
   "block.harder_progression.rose_gold_block": "Block of Rose Gold",
-  "item.harder_progression.copper_nugget": "Copper Nugget",
-  "item.harder_progression.diamond_nugget": "Diamond Nugget"
+  "block.harder_progression.raw_rose_block": "Block of Raw Rose ",
+  "block.harder_progression.rose_block": "Block of Rose"
 }

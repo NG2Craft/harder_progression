@@ -41,10 +41,9 @@ public class RoseItems {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(RoseBlocks.ROSE_ORE);
-        });
-
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(RoseBlocks.ROSE_GOLD_BLOCK);
+            entries.add(RoseBlocks.RAW_ROSE_BLOCK);
+            entries.add(RoseBlocks.ROSE_BLOCK);
         });
 
     }
