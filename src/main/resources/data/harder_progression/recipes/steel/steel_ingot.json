@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "harder_progression:raw_steel"
+  },
+  "result": "harder_progression:steel_ingot",
+  "experience": 0.9,
+  "cookingtime": 300
+}
