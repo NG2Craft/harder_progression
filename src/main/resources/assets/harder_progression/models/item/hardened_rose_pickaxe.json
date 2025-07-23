@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "harder_progression:item/rose/hardened_rose_pickaxe"
+  }
+}

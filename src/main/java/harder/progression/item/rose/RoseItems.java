@@ -21,6 +21,9 @@ public class RoseItems {
     public static final Item ROSE_GOLD_PICKAXE = registerItem("rose_gold_pickaxe",
             new PickaxeItem(RoseTools.ROSE_GOLD, 1, -2.8F, new FabricItemSettings()));
 
+    public static final Item HARDENED_ROSE_PICKAXE = registerItem("hardened_rose_pickaxe",
+            new PickaxeItem(RoseTools.ROSE_GOLD, 1, -2.8F, new FabricItemSettings()));
+
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(Harder_progression.MOD_ID, name), item);
     }
@@ -39,6 +42,7 @@ public class RoseItems {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
             entries.add(ROSE_GOLD_PICKAXE);
+            entries.add(HARDENED_ROSE_PICKAXE);
         });
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {

@@ -9,6 +9,11 @@ public enum RoseTools implements ToolMaterial {
     ROSE_GOLD(2, 1561, 12.0F, 2.0F, 14, () -> {
         // mining level, durability, speed, attack damage, enchantability
         return Ingredient.ofItems(RoseItems.ROSE_GOLD_INGOT);
+    }),
+
+    HARDENED_ROSE(4, 2500, 15.0F, 6.0F, 18, () -> {
+        // mining level, durability, speed, attack damage, enchantability
+        return Ingredient.ofItems(RoseItems.HARDENED_ROSE);
     });
 
     private final int miningLevel;

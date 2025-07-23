@@ -36,31 +36,16 @@
               "condition": "minecraft:match_tool",
               "predicate": {
                 "items": [
-                  "minecraft:golden_pickaxe"
-                ]
-              }
-            },
-            {
-              "condition": "minecraft:match_tool",
-              "predicate": {
-                "items": [
-                  "harder_progression:rose_gold_pickaxe"
-                ]
-              }
-            },
-            {
-              "condition": "minecraft:match_tool",
-              "predicate": {
-                "items": [
-                  "minecraft:diamond_pickaxe"
-                ]
-              }
-            },
-            {
-              "condition": "minecraft:match_tool",
-              "predicate": {
-                "items": [
-                  "minecraft:netherite_pickaxe"
+                  "harder_progression:bone_pickaxe",
+                  "harder_progression:copper_pickaxe",
+                  "minecraft:iron_pickaxe",
+                  "harder_progression:steel_pickaxe",
+                  "minecraft:golden_pickaxe",
+                  "harder_progression:rose_gold_pickaxe",
+                  "harder_progression:ruby_pickaxe",
+                  "minecraft:diamond_pickaxe",
+                  "minecraft:netherite_pickaxe",
+                  "harder_progression:hardened_rose_pickaxe"
                 ]
               }
             }
