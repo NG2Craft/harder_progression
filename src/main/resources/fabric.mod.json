@@ -16,7 +16,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"harder.progression.Harder_progression"
+			"harder.progression.HarderProgression"
 		],
 		"client": [
 			"harder.progression.Harder_progressionClient"
